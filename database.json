@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "name": "Soty",
+      "lastname": "Pink",
+      "email": "Soty@gmail.com",
+      "age": 25,
+      "address": "Buguma",
+      "password": "Soty123",
+      "id": "1",
+      "role": "admin",
+      "posts": [
+        {
+          "text": "Hello World",
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "user1",
+      "name": "Fubi",
+      "lastname": "Hart",
+      "email": "Fubi@gmail.com",
+      "age": 30,
+      "address": "Port Harcourt",
+      "password": "Fubi123",
+      "role": "user",
+      "posts": [
+        {
+          "text": "Hello Earth",
+          "id": "1"
+        },
+        {
+          "text": "great",
+          "id": 2
+        },
+        {
+          "text": "Exciting",
+          "id": 3
+        },
+        {
+          "text": "Soft",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Emma",
+      "lastname": "Smith",
+      "email": "Emma@gmail.com",
+      "age": 32,
+      "address": "Lagos",
+      "password": "Emma123",
+      "role": "user",
+      "posts": [
+        {
+          "text": "Hello Code",
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "John",
+      "lastname": "Doe",
+      "email": "John@gmail.com",
+      "age": 29,
+      "address": "Abuja",
+      "password": "John123",
+      "role": "user",
+      "posts": [
+        {
+          "text": "Hello Web",
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+a{
+    text-decoration: none;
+}
+
+#main-nav{
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 50px;
+background-color: rgb(182, 146, 99);
+
+}
+
+nav div {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+
+}
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    gap:20px;
+}
+
+#sidebar {
+    padding: 20px 0px;
+    height: 75vh;
+    background-color: rgb(233, 233, 233);
+}
+
+#sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+    padding: 20px; 
+}
+
+#sidebar nav a {
+    display: flex;
+    gap:5px;
+    align-items: center;
+}
+
+#sidebar nav a svg {
+    height: 20px;
+    width:20px;
+}
+
+
+.input-form{
+    margin-top: 50px;
+    padding: 20px;
+    background-color: rgb(235, 228, 228);
+}
+
+.input-form form {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-form form button {
+    padding: 10px 30px;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+
+.input-form form textarea {
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.post-list{
+    padding: 20px 0;
+}
+
+
+.post {
+    margin-top: 20px;
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.post-icons{
+    display: flex;
+    list-style: none;
+    gap:10px;
+    align-items: center;
+}
+
+.post svg {
+    height: 20px;
+    width: 20px;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.main-login {
+    width: 100%;
+    min-height: 75vh;
+    display: grid;
+    place-content: center;
+}
+
+.login {
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.group-form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+
+.group-form input {
+    padding: 10px;
+}
+
+.login-form button{
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 10px 0px;
+    color: black;
+}
+
+.login-form button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* From Uiverse.io by barisdogansutcu */ 
+svg {
+ width: 3.25em;
+ transform-origin: center;
+ animation: rotate4 2s linear infinite;
+}
+
+circle {
+ fill: none;
+ stroke: hsl(214, 97%, 59%);
+ stroke-width: 2;
+ stroke-dasharray: 1, 200;
+ stroke-dashoffset: 0;
+ stroke-linecap: round;
+ animation: dash4 1.5s ease-in-out infinite;
+}
+
+@keyframes rotate4 {
+ 100% {
+  transform: rotate(360deg);
+ }
+}
+
+@keyframes dash4 {
+ 0% {
+  stroke-dasharray: 1, 200;
+  stroke-dashoffset: 0;
+ }
+
+ 50% {
+  stroke-dasharray: 90, 200;
+  stroke-dashoffset: -35px;
+ }
+
+ 100% {
+  stroke-dashoffset: -125px;
+ }
+}
