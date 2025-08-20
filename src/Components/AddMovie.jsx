@@ -14,7 +14,7 @@ function AddMovie() {
     rate: 0,
   });
   console.log(movie);
-  const  dispatch = useDispatch()
+  const dispatch = useDispatch()
 
    const handleSubmit = () => {
     dispatch(add(movie))
